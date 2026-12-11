@@ -14,7 +14,7 @@
 		"better-sqlite3": "^11.9.0",
 		"dotenv": "^16.4.7",
 		"drizzle-orm": "^0.40.0",
-		"node-ical": "^0.20.1",
+		"node-ical": "^0.21.0",
 		"zod": "^3.24.2"
 	},
 	"devDependencies": {
